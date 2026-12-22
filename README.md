@@ -1,7 +1,8 @@
 # Compositional Diffusion with Maximal-Noise Transitions for Long-Horizon Planning
 
 [[Project page]](https://max-comp-diffusion.github.io/)
-[[Paper]](https://openreview.net/forum?id=POJ7IYMTqS)
+[[Paper]](https://arxiv.org/pdf/2612.34797)
+[[ArXiv]](https://arxiv.org/abs/2612.34797)
 <!-- declare variables -->
 
 
